@@ -1,0 +1,474 @@
+:root {
+    --main-bg: #ffffff;
+    --light-bg: #f8f9fa;
+    --text-dark: #2c2c2c;
+    --primary-color: #bfa06f;  /* ذهبي */
+    --primary-hover: #a98c5c;
+    --secondary-color: #4b6043; /* زيتوني */
+    --secondary-hover: #3e5139;
+}
+
+body {
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 110px;
+}
+.image1{
+  margin-left: 30px;
+  cursor: pointer;
+}
+.navbar {
+    background-color: var(--main-bg) !important;
+}
+.navbar-brand{
+  font-family:"Poller One", sans-serif;
+  font-size: 30px;
+}
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .dropdown-toggle {
+    color: var(--text-dark) !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .navbar-brand:hover {
+    color: var(--primary-color) !important;
+}
+
+.btn-outline-primary-custom {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-outline-primary-custom:hover {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-hover);
+}
+
+.btn-outline-secondary-custom {
+    border-color: var(--secondary-color);
+    color: var(--secondary-color);
+}
+
+.btn-outline-secondary-custom:hover {
+    background-color: var(--secondary-color);
+    color: white;
+    border-color: var(--secondary-hover);
+}
+
+.bbt {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.bbt:hover {
+    color: white !important;
+}
+
+.fa-solid {
+    color: #989fa7;
+    margin: 4px;
+}
+
+.btn {
+    padding: 5px 15px;
+}
+
+.form-select {
+    margin: 0px 10px;
+}
+
+.custom-select-small {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    height: auto;
+    width: 300px;
+}
+
+.fo {
+    padding: 0px 20%;
+}
+
+.fo form input[type="search"] {
+    text-align: left;
+    padding-left: 0px;
+}
+
+.btt {
+    padding: 5px 45px;
+    border-radius: 4px;
+}
+
+.card-body span {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.fa-heart {
+    margin: 0px 10px;
+}
+
+.card-img-top {
+    height: 350px;
+    object-fit: contain;
+    padding: 0;
+    margin: 0;
+}
+.section-form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60%;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: var(--light-bg);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.first{
+ width: 47%;
+}
+.firstn{
+  margin-left: -90%;
+}
+.last{
+  width: 50%;
+  margin-top: -70px;
+  margin-left: 50%;
+}
+.lastn{
+  margin-left: 80px;
+}
+.lon {
+  text-decoration: none;
+  color: var(--secondary-color);
+  font-weight: 500;
+}
+.lon:hover {
+  text-decoration: underline;
+  color: var(--secondary-hover);
+}
+.form-label {
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.form-control {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.1rem rgba(191, 160, 111, 0.25);
+}
+.btn-outline-primary-custom {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  transition: 0.3s;
+}
+
+.btn-outline-primary-custom:hover {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-hover);
+}
+.cart-item {
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cart-item:hover {
+  background-color: #f5f2eb; /* لون ذهبي فاتح خفيف */
+  transform: scale(1.01);
+}
+
+.qty-btn {
+  width: 32px;
+  height: 32px;
+  line-height: 1;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.qty-btn:hover {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+.carts_products {
+  width: 270px; /* أو أي عرض يناسبك */
+  max-height: 400px;
+  overflow-y: auto;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  left: -100px;
+  transform: translateX(-40px);
+}
+.card {
+  height: 300px;
+  max-width: 900px;
+  margin: 0 auto;
+  border: 1px solid #ddd;               /* لون الحد الأساسي */
+  border-radius: 10px;
+  transition: all 0.3s ease;            /* سلاسة الحركة */
+  background-color: #fff;
+}
+.card:hover {
+  border-color: #28a745;                /* ✅ اللون الأخضر عند المرور */
+  box-shadow: 0 6px 18px rgba(0, 128, 0, 0.2); /* ظل خفيف باللون الأخضر */
+  transform: translateY(-8px);          /* الكارت يطلع لقدام شوية */
+}
+.cart-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 180px; /* ارتفاع الكارت */
+  width: 560px;
+
+}
+.cart-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgb(3, 3, 3);
+  border:1px solid #3e5139;
+}
+.cart-img {
+  width: 150px;      /* عرض الصورة */
+  height: 150px;     /* ارتفاع الصورة */
+  object-fit: cover; /* لتعبئة المساحة بدون تشويه */
+  border-radius: 10px;
+}
+.cart-info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* زرار - و +  */
+.quantity-btn {
+   width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+
+}
+.cart-qty-btn {
+  border-color: #aaa;        /* لون الإطار الأساسي */
+  color: #333;               /* لون النص */
+  transition: all 0.2s ease; /* سلاسة التغيير */
+}
+
+.cart-qty-btn:hover {
+  background-color: #e4ca9f; /* ✅ اللون عند المرور */
+  color: #fff;               /* لون النص أثناء hover */
+  border-color: #d5b683;     /* نفس لون الخلفية */
+}
+
+.quantity {
+  min-width: 25px;
+  text-align: center;
+}
+.remove-btn {
+  width: 170px;
+  font-size: 0.85rem;
+  margin-left: 170px;
+  margin-top: -47px;
+}
+
+#user_info {
+  list-style: none;
+   margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.navbar .container-fluid {
+      display: flex;
+      align-items: center;
+}
+
+.shopping_cart {
+      cursor: pointer;
+ }
+.carts_products {
+      display: none;
+      z-index: 1000;
+}
+.shopping_cart:hover .carts_products {
+      display: block;
+}
+
+.hidden {
+  display: none !important;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+.favorite-icon {
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-size: 1.5rem;
+}
+
+/* تنسيق الكارت نفسه */
+#favorites-section .card {
+  height: 100%;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  border: none;
+  transition: transform 0.3s ease;
+}
+#favorites-section .card:hover {
+  transform: translateY(-5px);
+}
+/* الصورة داخل كارت المفضلة */
+#favorites-section .card img {
+  max-height: 250px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  margin-top: -10px;
+}
+/* النصوص والأيقونة */
+#favorites-section h5 {
+  font-size: 18px;
+  margin-bottom: 0.5rem;
+}
+#favorites-section p {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+#favorites-section .fa-heart {
+  font-size: 1.3rem;
+  color: #c52c2c;
+  cursor: pointer;
+  align-self: center;
+}
+.favorite-icon {
+  color: #e7e9e7;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.favorite-icon:hover {
+  color: #2e3d2b;
+}
+
+/* لما تبقى مفعلة */
+.favorite-icon.active-heart {
+  color: #3e5139 !important;
+}
+
+#favorites-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(800px, 1fr));
+  gap: 20px;
+}
+.favorite-card {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.favorite-card:hover {
+  border-color: #3e5139; /* ✅ أخضر عند المرور */
+  box-shadow: 0 4px 12px rgb(3, 3, 3);
+  transform: translateY(-8px);
+}
+
+.favorite-card img.favorite-img {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+/* تنسيق الكروت داخل صفحة cartproducts.html */
+.products .card,
+#favorites-section .card {
+  width: 100%;
+  height: 600px;              /* ← الطول الكلي للكارت */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+.products .card:hover,
+#favorites-section .card:hover {
+  transform: translateY(-5px);
+}
+/* الصورة داخل الكارت */
+.products .card img,
+#favorites-section .card img {
+  width: 100%;
+  height: 300px;             /* ← ارتفاع الصورة */
+  object-fit: cover;         /* ← يخلي الصورة ما تتشوّهش */
+  border-radius: 10px;
+}
+/* العناوين */
+.products .card h5,
+#favorites-section .card h5 {
+  font-size: 1rem;
+  margin: 10px 0;
+  font-weight: bold;
+  text-align: center;
+}
+/* 👇 التحكم في ارتفاع الصورة داخل كروت المفضلة فقط */
+#favorites-section .card img {
+  height: 250px; /* ← غيّري الرقم زي ما تحبي */
+  object-fit: cover;
+  border-radius: 10px;
+  width: 100%;
+}
+/* السعر */
+.products .card p,
+#favorites-section .card p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+/* ترتيب الكروت في صف */
+.products .col-md-4,
+#favorites-section .col-md-4 {
+  display: flex;
+  justify-content: center;
+}
+.card img {
+  width: 40%;
+  height: 300px;
+  object-fit: cover;
+}
+.favorite-card {
+  height: 450px;
+  width: 400px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  background-color: #fff;
+  padding: 15px;
+}
+
+
+
+
